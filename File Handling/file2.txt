@@ -1,0 +1,2 @@
+
+Modes lilke read, write and append etc..We are learnig file handling modesWe are learnig file handling modes

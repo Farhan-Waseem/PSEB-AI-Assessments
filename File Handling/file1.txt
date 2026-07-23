@@ -1,0 +1,1 @@
+Modes lilke read, write and append etc..
